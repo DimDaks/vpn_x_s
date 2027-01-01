@@ -1,3 +1,6 @@
+c:\Core\Xray-windows-64\
+c:\Core\sing-box\
+
 # vpn_x_s
 впн ядро xray sing-box
 Hiddify писал название потому что он быстро тестировал конфигурации
